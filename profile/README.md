@@ -26,9 +26,10 @@ Live progress on the next djehuty releases — full detail on the
 
 <!-- MILESTONES:START -->
 <details open>
-<summary><b>v26.10</b> &nbsp;·&nbsp; due 2026-12-01 &nbsp;·&nbsp; <code>░░░░░░░░░░</code> 0% &nbsp;·&nbsp; 0 of 1 done</summary>
+<summary><b>v26.10</b> &nbsp;·&nbsp; due 2026-12-01 &nbsp;·&nbsp; <code>██████████</code> 100% &nbsp;·&nbsp; 2 of 2 done</summary>
 
-- [ ] [#506](https://github.com/4TUResearchData/djehuty/issues/506) \[IMPROVEMENT\]: Lint `src/djehuty/schema/`
+- [x] [#507](https://github.com/4TUResearchData/djehuty/issues/507) \[IMPROVEMENT\]: Lint `community/scripts/generate_ics.py`
+- [x] [#506](https://github.com/4TUResearchData/djehuty/issues/506) \[IMPROVEMENT\]: Lint `src/djehuty/schema/`
 
 </details>
 
