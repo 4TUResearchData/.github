@@ -26,23 +26,25 @@ Live progress on the next djehuty releases — full detail on the
 
 <!-- MILESTONES:START -->
 <details open>
-<summary><b>v26.10</b> &nbsp;·&nbsp; due 2026-12-01 &nbsp;·&nbsp; <code>██████████</code> 100% &nbsp;·&nbsp; 2 of 2 done</summary>
+<summary><b>v26.9.2</b> &nbsp;·&nbsp; due 2026-12-01 &nbsp;·&nbsp; <code>██████████</code> 100% &nbsp;·&nbsp; 3 of 3 done</summary>
 
 - [x] [#507](https://github.com/4TUResearchData/djehuty/issues/507) \[IMPROVEMENT\]: Lint `community/scripts/generate_ics.py`
 - [x] [#506](https://github.com/4TUResearchData/djehuty/issues/506) \[IMPROVEMENT\]: Lint `src/djehuty/schema/`
+- [x] [#449](https://github.com/4TUResearchData/djehuty/issues/449) \[IMPROVEMENT\]: Require a title when a resource DOI is added, and the other way round
 
 </details>
 
 <details>
-<summary><b>v26.11</b> &nbsp;·&nbsp; due 2026-12-15 &nbsp;·&nbsp; <code>░░░░░░░░░░</code> 0% &nbsp;·&nbsp; 0 of 2 done</summary>
+<summary><b>v26.10</b> &nbsp;·&nbsp; due 2026-12-15 &nbsp;·&nbsp; <code>░░░░░░░░░░</code> 0% &nbsp;·&nbsp; 0 of 3 done</summary>
 
+- [ ] [#529](https://github.com/4TUResearchData/djehuty/issues/529) \[BUG\]: DataCite version links point in the wrong direction
 - [ ] [#349](https://github.com/4TUResearchData/djehuty/issues/349) \[BUG\]: Collection editor drops the ORCID of a manually added author
 - [ ] [#299](https://github.com/4TUResearchData/djehuty/issues/299) \[NEW FEATURE\]: admin > published datasets > retract | Enable retract all or multiple versions
 
 </details>
 
 <details>
-<summary><b>v26.12</b> &nbsp;·&nbsp; due 2026-12-29 &nbsp;·&nbsp; <code>░░░░░░░░░░</code> 0% &nbsp;·&nbsp; 0 of 2 done</summary>
+<summary><b>v26.11</b> &nbsp;·&nbsp; due 2026-12-29 &nbsp;·&nbsp; <code>░░░░░░░░░░</code> 0% &nbsp;·&nbsp; 0 of 2 done</summary>
 
 - [ ] [#262](https://github.com/4TUResearchData/djehuty/issues/262) \[IMPROVEMENT\]: Rework usage statistics to avoid overloading Virtuoso
 - [ ] [#153](https://github.com/4TUResearchData/djehuty/issues/153) \[BUG\]: search bar giving a GATEWAY TIMEOUT error on the first run
