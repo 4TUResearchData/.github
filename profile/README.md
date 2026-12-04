@@ -35,12 +35,13 @@ Live progress on the next djehuty releases — full detail on the
 </details>
 
 <details>
-<summary><b>v26.10</b> &nbsp;·&nbsp; due 2026-12-15 &nbsp;·&nbsp; <code>░░░░░░░░░░</code> 0% &nbsp;·&nbsp; 0 of 4 done</summary>
+<summary><b>v26.10</b> &nbsp;·&nbsp; due 2026-12-15 &nbsp;·&nbsp; <code>██░░░░░░░░</code> 20% &nbsp;·&nbsp; 1 of 5 done</summary>
 
 - [ ] [#536](https://github.com/4TUResearchData/djehuty/issues/536) \[BUG\]: The dataset edit form shows at most 10 keywords
-- [ ] [#529](https://github.com/4TUResearchData/djehuty/issues/529) \[BUG\]: DataCite version links point in the wrong direction
+- [x] [#529](https://github.com/4TUResearchData/djehuty/issues/529) \[BUG\]: DataCite version links point in the wrong direction
 - [ ] [#349](https://github.com/4TUResearchData/djehuty/issues/349) \[BUG\]: Collection editor drops the ORCID of a manually added author
 - [ ] [#299](https://github.com/4TUResearchData/djehuty/issues/299) \[NEW FEATURE\]: admin > published datasets > retract | Enable retract all or multiple versions
+- [ ] [#84](https://github.com/4TUResearchData/djehuty/issues/84) \[IMPROVEMENT\]: Preserve folder structure and nested file organization in deposits
 
 </details>
 
